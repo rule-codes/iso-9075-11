@@ -24,3 +24,12 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - tvOS 27
 - watchOS 27
 - visionOS 27
+
+## Interface
+
+### ISO_9075_11
+
+- `ISO.9075.11` (enum)
+- `ISO.9075.11.Schema` (struct)
+- `ISO.9075.11.Schema.Column` (struct)
+- `ISO.9075.11.Schema.Table` (struct)

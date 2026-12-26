@@ -16,20 +16,19 @@ let package = Package(
         .library(name: "ISO 9075-11 Test Support", targets: ["ISO 9075-11 Test Support"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/iso-9075", branch: "main")
+        .package(url: "https://github.com/rule-codes/iso-9075-2", branch: "main")
     ],
     targets: [
         .target(
             name: "ISO 9075-11",
             dependencies: [
-                .product(name: "ISO 9075 Information Schema", package: "iso-9075")
+                .product(name: "ISO 9075-2", package: "iso-9075-2")
             ]
         ),
         .target(
             name: "ISO 9075-11 Test Support",
             dependencies: [
-                .target(name: "ISO 9075-11"),
-                .product(name: "ISO 9075 Test Support", package: "iso-9075"),
+                .target(name: "ISO 9075-11")
             ],
             path: "Tests/Support"
         ),
