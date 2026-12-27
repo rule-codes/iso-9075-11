@@ -1,6 +1,6 @@
 # iso-9075-11
 
-Use this package when you need the schema of a database as ISO 9075-11 describes it: its tables and their columns.
+Use this package when you need the information schema of a SQL database as ISO/IEC 9075-11 (SQL/Schemata) defines it.
 
 Class: standard.
 
@@ -11,6 +11,22 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - `.package(url: "https://github.com/rule-codes/iso-9075-11", branch: "main")`
 - `.product(name: "ISO 9075-11", package: "iso-9075-11")`
 - `.product(name: "ISO 9075-11 Test Support", package: "iso-9075-11")`
+
+Module `Either` here has the same name as the one of pointfreeco/swift-prelude; to use both, write:
+
+`.product(name: "Either", package: "swift-prelude", moduleAliases: ["Either": "PointFreeEither"])`
+
+Module `Lazy` here has the same name as the one of guillermomuntaner/Burritos; to use both, write:
+
+`.product(name: "Burritos", package: "Burritos", moduleAliases: ["Lazy": "BurritosLazy"])`
+
+Module `Storage` here has the same name as the one of supabase/supabase-swift; to use both, write:
+
+`.product(name: "Storage", package: "supabase-swift", moduleAliases: ["Storage": "SupabaseStorage"])`
+
+Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; to use both, write:
+
+`.product(name: "Tagged", package: "swift-tagged", moduleAliases: ["Tagged": "PointFreeTagged"])`
 
 ## Products
 
