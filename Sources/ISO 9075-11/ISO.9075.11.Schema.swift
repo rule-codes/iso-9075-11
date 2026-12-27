@@ -17,7 +17,7 @@ extension ISO.`9075`.`11` {
 extension ISO.`9075`.`11`.Schema: CustomStringConvertible {
     public var description: String {
         var text = ""
-        text.reserveCapacity(tables.reduce(1) { $0 + $1.capacity + 1 })
+        text.reserveCapacity(tables.reduce(1) { $0 &+ $1.capacity &+ 1 })
         for table in tables {
             if !text.isEmpty { text += "\n" }
             table.write(into: &text)

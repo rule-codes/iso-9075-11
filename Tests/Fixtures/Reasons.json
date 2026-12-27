@@ -1,0 +1,16 @@
+[
+  {
+    "place": "Sources/ISO 9075-11/ISO.9075.11.Schema.Column.swift ISO.`9075`.`11`.Schema.Column.capacity result",
+    "digest": "43b9d362749345c4",
+    "claim": "unnoticeable",
+    "reason": "The value only feeds `text.reserveCapacity(...)` in the descriptions of a column, a table and a schema, so another value changes only how often the text grows. The text that is written is the same.",
+    "writer": 9666
+  },
+  {
+    "place": "Sources/ISO 9075-11/ISO.9075.11.Schema.Table.swift ISO.`9075`.`11`.Schema.Table.capacity result",
+    "digest": "0074476187a9d964",
+    "claim": "unnoticeable",
+    "reason": "The value only feeds `text.reserveCapacity(...)` in the descriptions of a table and a schema, so another value changes only how often the text grows. The text that is written is the same.",
+    "writer": 9666
+  }
+]
